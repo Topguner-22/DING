@@ -1,0 +1,218 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #203730;
+    color: white;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  flex-direction: column;
+}
+.entete {
+  background-color: #203730;
+  color: white;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 32px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.navbar {
+  display: flex;
+  gap: 32px;
+}
+
+.banniere {
+  background-color: #3e5069;
+  text-align: center;
+  padding: 16px 24px;
+  font-size: 16x;
+}
+.bouton {
+  background-color: #f9b43e;
+  color: #203730;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+.bouton-secondaire {
+  background-color: #25d5f8;
+  color: #3e5069;
+}
+/* CARTE */
+.la-carte {
+  text-align: center;
+  line-height: 1.5;
+}
+
+.nav-carte {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+p {
+  font-family: Arial, sans-serif;
+}
+
+.week-plates {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.wpp-size {
+  width: 300px;
+}
+
+.week-plate {
+  /* background-color: red; */
+  height: 500px;
+  width: 340px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* BRUNCH */
+
+.brunch-principal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    margin: 16px;
+}
+
+.brunch-haut{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.pres-brunch{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.titre-brunch{
+    font-family: 'Franklin Gothic Medium',sans-serif;
+    font-size: 48px;
+}
+
+.intro-brunch{
+    font-size: 24px;
+}
+
+.card-formule{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4px;
+    gap: 24px;
+
+}
+
+.formule{
+    background-color: #3E5069;
+    color: white;
+    padding: 16px;
+    font-size: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 480px;
+    text-align: center;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.titre-formule{
+    color: #F9B43E;
+    font-size: 32px;
+}
+
+.prix-formule{
+    font-weight: bold;
+}
+
+/* .btn-reserver{
+    color: white;
+    background-color: #25D5F8;
+    padding: 8px;
+    width: 300px;
+
+} */
+
+.bouton {
+  background-color: #f9b43e;
+  color: #203730;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.btn-vers-carte{
+    margin: 16px;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+
+    
+}
+
+.btn-aller-carte{
+    color: white;
+    background-color: #F9B43E;
+    padding: 16px;
+    width: 400px;
+    text-decoration: none;
+    font-size: 32px;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+.footer {
+  background-color: #203730;
+  color: white;
+  padding: 24px 32px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar-footer {
+  display: flex;
+  flex-direction: row;
+}
+.mentions {
+  color: white;
+  text-decoration: none;
+}
+.carte {
+  background-color: #3e5069;
+  border-radius: 4px;
+}
+.carte-secondaire {
+  border: 2px solid #f9b43e;
+}
